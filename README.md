@@ -1,6 +1,6 @@
 # RakeProof
 
-[简体中文](#简体中文)
+[Open RakeProof](https://loaff123.github.io/rakeproof/) · [简体中文](#简体中文)
 
 A simulated panel of 270 people gives **60.48%** support for longer opening
 hours after ordinary raking. Fix the same two sets of targets and allow each
