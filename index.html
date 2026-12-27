@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112e38">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>RakeProof · Survey weight audit</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head><body>
+<header><div class="wrap row">
+<div class="brand"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#135c58"/><path d="M8 9h19M8 17h12M8 25h6" stroke="white" stroke-width="4"/><path d="m18 24 4 4 8-11" fill="none" stroke="#e0ff78" stroke-width="3"/></svg>RakeProof</div>
+<span id="tag"></span><button id="lang"></button></div></header>
+<main class="wrap">
+<div class="row tools"><label for="case" id="caseLabel"></label>
+<select id="case"></select><button id="edit"></button><button id="template"></button><button id="export"></button>
+</div>
+<section class="hero">
+<div class="summary">
+<div class="micro" id="context"></div>
+<h1 id="question"></h1>
+<div id="result" role="status"></div>
+<p id="take"></p>
+<div class="facts" id="facts"></div>
+</div>
+<div class="curve">
+<div class="row"><h2 id="curveTitle"></h2><span id="unit"></span></div>
+<div id="chart"></div><div class="row"><label for="cap" id="capLabel"></label><output for="cap" id="capValue"></output></div>
+<input type="range" id="cap" step="1" max="1000">
+<div class="row"><span id="floor"></span><button id="fit"></button></div>
+</div></section>
+<div class="columns">
+<section class="box"><div class="row"><h2 id="matrixTitle"></h2><span class="chip" id="status"></span></div>
+<div class="modes"><button id="low"></button><button id="high"></button><button id="diff"></button><button id="sample"></button></div>
+<div class="scroll" tabindex="0" id="matrix"></div>
+<p id="hint"></p><div id="detail" aria-live="polite"></div>
+</section>
+<section class="box"><div class="micro" id="proofLabel"></div>
+<h2 id="cutTitle"></h2>
+<p id="cut"></p>
+<div class="rule"></div>
+<h3 id="baselineTitle"></h3><p id="baseline"></p>
+<div class="actions"><button id="proof"></button><button id="csv"></button><button id="audit"></button></div>
+</section></div>
+<details><summary id="help"></summary><div id="notes"></div></details>
+<footer><span id="foot"></span> <a href="./LICENSE" download>LICENSE</a></footer>
+</main>
+<dialog aria-labelledby="dialogTitle"><div class="row"><h2 id="dialogTitle"></h2><button id="close"></button></div>
+<p id="format"></p>
+<textarea id="json" rows="13" spellcheck="false"></textarea>
+<p role="alert" id="error"></p>
+<button id="apply"></button>
+</dialog>
+</body></html>
