@@ -1,0 +1,5 @@
+Local prefix /rakeproof/ 156.0.8078.79
+PASS 1366 900 layout, keys, chart, edits, languages, negative proof, four downloads
+PASS 390 844 layout, keys, chart, edits, languages, negative proof, four downloads
+PASS 320 720 layout, keys, chart, edits, languages, negative proof, four downloads
+PASS 768 1024 layout, keys, chart, edits, languages, negative proof, four downloads
